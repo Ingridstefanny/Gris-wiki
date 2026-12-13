@@ -1,4 +1,3 @@
-// js/dados.js
 export const artigos = [
   {
     "id": "capitulo-1",

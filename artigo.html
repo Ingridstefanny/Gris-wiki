@@ -7,21 +7,26 @@
 </head>
 <body>
     <nav class="capitulos">
-        <ul id="lista-capitulos"></ul>
+        <ul>
+            <li><a href="artigo.html?id=capitulo-1">Capítulo 1</a></li>
+            <li><a href="artigo.html?id=capitulo-2">Capítulo 2</a></li>
+            <li><a href="artigo.html?id=capitulo-3">Capítulo 3</a></li>
+            <li><a href="artigo.html?id=capitulo-4">Capítulo 4</a></li>
+            <li><a href="artigo.html?id=capitulo-5">Capítulo 5</a></li>
+        </ul>
+        <ul>
+            <li><a href="artigo.html?id=habilidade-1">Pular e correr</a></li>
+            <li><a href="artigo.html?id=habilidade-2">Pesada</a></li>
+            <li><a href="artigo.html?id=habilidade-3">Salto duplo</a></li>
+            <li><a href="artigo.html?id=habilidade-4">Nadar</a></li>
+            <li><a href="artigo.html?id=habilidade-5">Cantar</a></li>
+        </ul>
     </nav>
-    <main>
-        <article class="capitulos-conteudo" id="artigo-conteudo">
-            <h1 id="artigo-titulo"></h1>
-            <img id="artigo-imagem" alt="" hidden>
-            <p id="artigo-descricao"></p>
-            <h2 id="artigo-subtitulo">Passo a Passo</h2>
-            <div id="artigo-passos"></div>
-        </article>
 
-        <section class="habilidades">
-            <h2>Habilidades</h2>
-            <div id="habilidades"></div>
-        </section>
+    <main>
+        <h1 id="titulo"></h1>
+        <img id="imagem" alt="">
+        <div id="texto"></div>
     </main>
     <script type="module" src="js/artigo.js"></script>
 </body>
