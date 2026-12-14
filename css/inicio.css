@@ -170,3 +170,34 @@ main {
     background-repeat: repeat-y, repeat-y;
     background-size: 350px 650px, 350px 650px;
 }
+
+/* Títulos das seções */
+
+.secao-etiqueta {
+    color: var(--marrom);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0 0 8px;
+}
+
+.secao-titulo {
+    color: var(--vermelho);
+    font-size: 36px;
+    margin: 0 0 25px;
+}
+
+/* Seção sobre */
+
+.sobre {
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+.sobre-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
