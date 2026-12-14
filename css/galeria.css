@@ -1,0 +1,156 @@
+:root {
+  --fundo: #f1f2d0;
+  --texto: #555345;
+  --marrom: #78683f;
+  --vermelho: #8b2a29;
+  --rosa: #efcdb7;
+  --verde: #9baa85;
+  --borda: #c8c8aa;
+}
+
+body {
+  margin: 0;
+  background-color: var(--fundo);
+  color: var(--texto);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}   
+
+.logo{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--texto);
+  font-size: 23px;
+}
+
+.logo img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.menu{
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.menu a{
+  text-decoration: none;
+  color: var(--texto);
+  font-size: 15px;
+  font-weight: bold;
+  padding: 5px 0;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.menu a:hover{
+  color: var(--vermelho);
+}
+
+.menu a.ativo {
+  color: var(--vermelho);
+  border-bottom: 2px solid var(--vermelho);
+}
+
+.cabecalho{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 6%;
+  border-bottom: 2px solid var(--borda);
+  gap: 25px;
+  min-width: 98vw;
+}
+
+#botaotema {
+  background-color: var(--vermelho);
+  color: var(--fundo);
+  border: none;
+  border-radius: 25px;
+  padding: 9px 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#botaotema:hover {
+  opacity: 0.85;
+}
+
+main {
+  background-image:
+    url("../img/detalhe da esquerda.png"),
+    url("../img/detalhe da direita.png");
+  
+  background-position: left top, right top;
+  background-repeat: repeat-y, repeat-y;
+  background-size: 350px 650px, 350px 650px;
+  min-width: 98vw;
+}
+
+#galeria {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 50%;
+  margin: 0 auto;
+  grid-gap: 1vh 0;
+}
+
+.divisao-areas {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.alinhar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5%;
+  margin: 1% auto;
+}
+
+.titulo {
+  font-size: 3vw;
+  color: var(--vermelho);
+  letter-spacing: 2px;
+  line-height: 1;
+  margin: 20px 0;
+  white-space: nowrap;
+}
+
+.area-icone {
+  height: 5vw;
+}
+
+figure {
+  background-color: var(--rosa);
+  border: 1vh solid var(--rosa);
+  border-radius: 13px;
+  width: 90%;
+  margin: auto;
+}
+
+figure img {
+  width: 100%;
+  border-radius: 13px;
+}
+
+figcaption {
+  font-weight: bold;
+  padding-left: 1%;
+  margin: 0.5% 0px 1%;
+}
+
