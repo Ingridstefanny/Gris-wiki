@@ -11,7 +11,7 @@ export const artigos = [
       "Continue subindo e ela logo coletará outra estrela. Uma cena é acionada na parte superior, mostrando uma ponte estelar. Indicadores visuais e sonoros mostram que você tem duas das três estrelas necessárias. O conceito de ponte estelar se repete ao longo do jogo.",
       "Vá para a esquerda, pule nas escadas e comece a subir na torre. Uma ponte estelar se formará quando você chegar ao topo, pois esta requer apenas duas estrelas para ser concluída, levando você à torre que contém a estrela restante necessária para progredir ainda mais. Depois de coletar a estrela, desça novamente e volte para a primeira ponte estelar, que agora você pode completar e cruzar. Continue até acionar uma cena na palma da mão de uma estátua quebrada."
     ],
-    "imagem": "img/artigo/Capitulo_1.jpg"
+    "imagem": "img/artigo/capitulo-1.png"   
   },
   {
     "id": "capitulo-2",
@@ -25,7 +25,7 @@ export const artigos = [
       "Estrela do balão: encontre o balão com uma estrela e uma lembrança. Quebre a rocha abaixo dele, suba pela torre e use Pesada na plataforma presa ao balão para recolhê-lo.",
       "Final do capítulo: combine as estrelas para criar pontes de constelação e ative o moinho de vento final. Alcance as mãos de pedra, complete o desafio Verde e retorne ao templo. A árvore ganhará sua cor verde, as estrelas formarão a constelação e o próximo reino será revelado."
     ],
-    "imagem": "img/artigo/Capitulo_2.jpg"
+    "imagem": "img/artigo/capitulo-2.png"
   },
   {
     "id": "capitulo-3",
@@ -40,7 +40,7 @@ export const artigos = [
       "Desafio final e templo: avance pelas estátuas e pássaros gigantes, subindo até o sino colossal. Use Pesada perto do pássaro para resistir a seus gritos e fazê-lo tocar os sinos. Depois, siga pela ponte de estrelas até a estátua da mão estendida e complete o desafio Azul – Uma cor foi trazida de volta.",
       "Retorno ao templo: use pássaros vermelhos e cachoeiras flutuantes para atravessar a piscina e o lago. Ao alcançar o templo, fique abaixo da árvore central para reunir suas estrelas à constelação e concluir o capítulo."
     ],
-    "imagem": "img/artigo/Capitulo_3.jpg"
+    "imagem": "img/artigo/capitulo-3.png"
   },
   {
     "id": "capitulo-4",
@@ -55,7 +55,7 @@ export const artigos = [
       "Desafios e abismo: ache o túnel secreto abaixo da concha para concluir Depressão – Quarta Etapa; reúna as seis estrelas na concha para despertar a tartaruga vermelha, siga sua luz pelo abismo e suba a cachoeira até a mão da estátua (Amarelo – Uma Cor Foi Trazida de Volta).",
       "Fuga da enguia e templo: escape da enguia sincronizando o nado rápido, passe pelas águas-vivas, seja resgatado pela tartaruga na segunda perseguição, ilumine as árvores de luz e frondes azuis (com Pesada), suba as cachoeiras e libere as seis estrelas no templo."
     ],
-    "imagem": "img/artigo/Capitulo_4.jpg"
+    "imagem": "img/artigo/capitulo-4.png"
   },
   {
     "id": "capitulo-5",
@@ -70,7 +70,7 @@ export const artigos = [
       "Estrela e lembrança finais: colete a estrela no fim do caminho, cante para Fowl #7 (Fadas Encantadas – Cante para os Pássaros Encantados), quebre o piso e nade pelo corredor subaquático para confirmar a última lembrança.",
       "Encerramento: volte à área central da habilidade de cantar, cante para as flores nos dois lados da pedra para liberar pássaros vermelhos e suba a torre esquerda até o topo para a cena final na escuridão, concluindo o capítulo e o estágio da aceitação."
     ],
-    "imagem": "img/artigo/Capitulo_5.jpg"
+    "imagem": "img/artigo/capitulo-5.png"
   },
   {
     "id": "habilidade-1",
@@ -131,7 +131,7 @@ export const artigos = [
     "id": "simbolismo-1",
     "categoria": "simbolismo",
     "titulo": "Cinza (Início/Negação)",
-    "texto": [
+    "resumo": [
       "Apatia, choque, vazio, ausência de sentido após a perda.",
       "Cenário desértico e estático; Gris mal consegue correr ou pular no começo."
     ],
@@ -141,7 +141,7 @@ export const artigos = [
     "id": "simbolismo-2",
     "categoria": "simbolismo",
     "titulo": "Vermelho (Raiva)",
-    "texto": [
+    "resumo": [
       "Frustração, revolta, tempestade interna e necessidade de firmeza.",
       "Ventos violentos que empurram a personagem e exigem peso e resistência para avançar."
     ],
@@ -151,7 +151,7 @@ export const artigos = [
     "id": "simbolismo-3",
     "categoria": "simbolismo",
     "titulo": "Verde (Barganha)",
-    "texto": [
+    "resumo": [
       "Tentativa de negociar com a dor, apego a vínculos e busca por controle ou reparo.",
       "Florestas, ruínas vivas e momentos de tentativa de reconstruir o que se quebrou."
     ],
@@ -161,7 +161,7 @@ export const artigos = [
     "id": "simbolismo-4",
     "categoria": "simbolismo",
     "titulo": "Azul (Depressão)",
-    "texto": [
+    "resumo": [
       "Melancolia profunda, peso emocional, isolamento e mergulho no inconsciente.",
       "Cavernas submersas, águas escuras e ambientes opressores onde nadar simboliza lidar com o peso."
     ],
@@ -171,7 +171,7 @@ export const artigos = [
     "id": "simbolismo-5",
     "categoria": "simbolismo",
     "titulo": "Amarelo / Luz (Aceitação)",
-    "texto": [
+    "resumo": [
       "Clareza, calor, esperança e integração da perda sem apagar a história.",
       "Luz que revela caminhos ocultos, florescimento e reconciliação com o passado."
     ],

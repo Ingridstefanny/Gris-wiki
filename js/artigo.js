@@ -65,7 +65,7 @@ function criarIframeYoutube(urlEmbed, titulo) {
 }
 
 const idParam = new URLSearchParams(window.location.search).get("id");
-const id = idParam ? idParam.replace(/^trilhaSonora-/i, "musica-") : null;
+const id = idParam ? idParam.replace(/^trilhaSonora-/i, "musica-") : "capitulo-1";
 const artigo = artigos.find((a) => a.id === id);
 
 function marcarMenuAtivo(categoria) {
@@ -76,9 +76,15 @@ function marcarMenuAtivo(categoria) {
         musica: "musica-"
     };
     const prefixo = prefixosPorCategoria[categoria];
-    if (!prefixo) return;
 
     document.querySelectorAll(".menu a").forEach((link) => {
+        const href = link.getAttribute("href") ?? "";
+        link.classList.toggle("ativo", href === "artigo.html" || href.startsWith("artigo.html?"));
+    });
+
+    if (!prefixo) return;
+
+    document.querySelectorAll(".sub-menu a").forEach((link) => {
         const href = link.getAttribute("href") ?? "";
         const ativo = href.includes(`id=${prefixo}`) ||
             (categoria === "musica" && href.includes("id=trilhaSonora-"));
