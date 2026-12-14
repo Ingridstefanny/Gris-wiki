@@ -201,3 +201,54 @@ main {
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;
 }
+
+/* Bloco rosa */
+
+.sobre-jogo {
+    background-color: var(--rosa);
+    border-radius: 35px;
+    padding: 35px;
+    color: var(--marrom);
+}
+
+.sobre-jogo h3 {
+    font-size: 24px;
+    margin: 0 0 15px;
+}
+
+.sobre-jogo p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Bloco verde */
+
+.ficha-tecnica {
+    background-color: var(--verde);
+    border-radius: 35px;
+    padding: 35px;
+}
+
+.ficha-tecnica h3 {
+    color: var(--vermelho);
+    font-size: 24px;
+    margin: 0 0 15px;
+}
+
+.ficha-tecnica dl {
+    margin: 0;
+}
+
+.ficha-tecnica dt {
+    color: var(--vermelho);
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 12px;
+}
+
+.ficha-tecnica dd {
+    color: var(--texto);
+    font-size: 16px;
+    margin: 4px 0 0;
+}
