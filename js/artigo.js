@@ -64,16 +64,70 @@ function criarIframeYoutube(urlEmbed, titulo) {
     return iframe;
 }
 
-const id = new URLSearchParams(window.location.search).get("id");
+const idParam = new URLSearchParams(window.location.search).get("id");
+const id = idParam ? idParam.replace(/^trilhaSonora-/i, "musica-") : null;
 const artigo = artigos.find((a) => a.id === id);
+
+function marcarMenuAtivo(categoria) {
+    const prefixosPorCategoria = {
+        capitulo: "capitulo-",
+        habilidade: "habilidade-",
+        simbolismo: "simbolismo-",
+        musica: "musica-"
+    };
+    const prefixo = prefixosPorCategoria[categoria];
+    if (!prefixo) return;
+
+    document.querySelectorAll(".menu a").forEach((link) => {
+        const href = link.getAttribute("href") ?? "";
+        const ativo = href.includes(`id=${prefixo}`) ||
+            (categoria === "musica" && href.includes("id=trilhaSonora-"));
+        link.classList.toggle("ativo", ativo);
+    });
+}
+
+function criarLinkNavegacao(rotulo, item, direcao) {
+    if (!item) return null;
+
+    const link = document.createElement("a");
+    link.href = `artigo.html?id=${encodeURIComponent(item.id)}`;
+    link.textContent = rotulo;
+    link.classList.add(`navegacao-${direcao}`);
+    return link;
+}
+
+function renderizarNavegacao(artigoAtual) {
+    const artigosRelacionados = artigos.filter((item) => item.categoria === artigoAtual.categoria);
+    const indiceAtual = artigosRelacionados.findIndex((item) => item.id === artigoAtual.id);
+    const anterior = artigosRelacionados[indiceAtual - 1];
+    const proximo = artigosRelacionados[indiceAtual + 1];
+
+    const navegacao = document.querySelector("#navegacao-fim");
+    if (!navegacao) return;
+
+    navegacao.replaceChildren();
+
+    const linkAnterior = criarLinkNavegacao("← Anterior", anterior, "anterior");
+    const linkProximo = criarLinkNavegacao("Próximo →", proximo, "proximo");
+    if (linkAnterior) navegacao.append(linkAnterior);
+    if (linkProximo) navegacao.append(linkProximo);
+
+    navegacao.hidden = !linkAnterior && !linkProximo;
+}
 
 if (!artigo) {
     document.querySelector("#titulo").textContent = "Artigo não encontrado";
 } else {
+    marcarMenuAtivo(artigo.categoria);
+    renderizarNavegacao(artigo);
+
     const tituloTexto = artigo.titulo ?? "";
     document.title = `${tituloTexto || "Artigo"} | Wiki GRIS`;
     document.querySelector("#titulo").textContent = tituloTexto;
-    document.querySelector("#resumo").textContent = artigo.resumo ?? "";
+
+    const resumoEl = document.querySelector("#resumo");
+    resumoEl.textContent = artigo.resumo ?? "";
+    resumoEl.hidden = !artigo.resumo;
 
     const imagem = document.querySelector("#imagem");
     if (artigo.imagem) {
@@ -85,13 +139,15 @@ if (!artigo) {
     }
 
     const corpo = document.querySelector("#texto");
-    if (Array.isArray(artigo.texto)) {
+    const temTexto = Array.isArray(artigo.texto) && artigo.texto.length > 0;
+    if (temTexto) {
         artigo.texto.forEach((paragrafo) => {
             const p = document.createElement("p");
             p.textContent = paragrafo;
             corpo.append(p);
         });
     }
+    corpo.hidden = !temTexto;
 
     const containerVideo = document.querySelector("#video");
     if (containerVideo) {
@@ -105,5 +161,9 @@ if (!artigo) {
                 containerVideo.append(criarIframeYoutube(urlEmbed, tituloTexto));
             }
         });
+
+        const temVideo = containerVideo.children.length > 0;
+        const somenteVideo = temVideo && !temTexto && !artigo.imagem && !artigo.resumo;
+        document.querySelector("main").classList.toggle("somente-video", somenteVideo);
     }
 }

@@ -5,17 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Artigo</title>
 </head>
+<link rel="stylesheet" href="css/artigo.css">
 <body>
-    <header>
-        <nav>
+    <header class="cabecalho">
+         <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="Logo da GRISPEDIA">
+            <span>GRISPEDIA</span>
+        </a>
+        <nav class="menu">
             <a href="index.html">Inicio</a>
             <a href="artigo.html?id=capitulo-1">Capítulos</a>
             <a href="artigo.html?id=habilidade-1">Habilidades</a>
-            <a href="sobre.html">Sobre</a>
+            <a href="artigo.html?id=simbolismo-1">Simbolismo</a>
+            <a href="artigo.html?id=musica-1">Trilha Sonora</a>
+            <a href="Galeria.html">Galeria</a>
         </nav>
-        <div class="tema"></div>
+        <button id="botaotema">Tema Escuro</button>
     </header>
-    <nav class="capitulos">
+
+    <main>
+        <h1 id="titulo"></h1>
+        <p id="resumo"></p>                                     
+        <img id="imagem" alt="">
+        <div id="texto"></div>
+        <div id="video" class="video"></div>
+        <nav class="navegacao-artigos" id="navegacao-fim" aria-label="Navegação entre artigos" hidden></nav>
+    </main>
+
+    <footer class="rodape">
         <ul>
             <li><a href="artigo.html?id=capitulo-1">Capítulo 1</a></li>
             <li><a href="artigo.html?id=capitulo-2">Capítulo 2</a></li>
@@ -37,29 +54,21 @@
             <li><a href="artigo.html?id=simbolismo-4">Cores e emoções</a></li>
             <li><a href="artigo.html?id=simbolismo-5">Símbolos e metáforas</a></li>
         </ul>
-        
         <ul>
             <li><a href="artigo.html?id=musica-1">Mae</a></li>
             <li><a href="artigo.html?id=musica-2">Gris, Pt. 1</a></li>
             <li><a href="artigo.html?id=musica-3">Debris</a></li>
             <li><a href="artigo.html?id=musica-4">Meridian</a></li>
             <li><a href="artigo.html?id=musica-5">Chiasm</a></li>
+        </ul>
+        <ul>
             <li><a href="artigo.html?id=musica-6">Perseverance</a></li>
             <li><a href="artigo.html?id=musica-7">Boundary</a></li>
             <li><a href="artigo.html?id=musica-8">Windmill</a></li>
             <li><a href="artigo.html?id=musica-9">Opaque</a></li>
             <li><a href="artigo.html?id=musica-10">Tobu</a></li>
         </ul>
-
-    </nav>
-
-    <main>
-        <h1 id="titulo"></h1>
-        <p id="resumo"></p>                                     
-        <img id="imagem" alt="">
-        <div id="texto"></div>
-        <div id="video"></div>
-    </main>
+    </footer>
     <script type="module" src="js/artigo.js"></script>
 </body>
 </html>
