@@ -97,6 +97,27 @@ html {
     opacity: 0.85;
 }
 
+.container {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+
+.container .detalhe {
+    width: 400px;
+    height: auto;
+}
+
+.container .detalhe > .det-esquedo{
+    width: 400px;
+    height: 800px;
+}
+.container .detalhe > .det-direito{
+    width: 400px;
+    height: 800px;
+}
+
 main {
     max-width: 1000px;
     margin: 0 auto;
