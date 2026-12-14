@@ -104,6 +104,7 @@ main {
   grid-template-columns: 1fr 1fr 1fr;
   width: 50%;
   margin: 0 auto;
+  grid-gap: 1vh 0;
 }
 
 .divisao-areas {

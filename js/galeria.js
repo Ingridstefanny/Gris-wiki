@@ -22,12 +22,12 @@ function criarTitulo(id) {
   
   const divisao = document.createElement("div");
   divisao.classList.add("divisao-areas");
-  divisao.id = `area-${id}`;
+  id !== 7 ? divisao.id = `area-${id}` : divisao.id = `extras`;
   
   const alinhador = document.createElement("div");
   alinhador.classList.add("alinhar");
   const titulo = document.createElement("h1");
-  titulo.textContent = `Área ${id}: ${areaslookup[id-1]}`;
+  id !== 7 ? titulo.textContent = `Área ${id}: ${areaslookup[id-1]}` : titulo.textContent = `Extras`;
   titulo.classList.add("titulo");
   const imagem = document.createElement("img");
   imagem.setAttribute("src", `img/indicador-area-${id}.png`);
