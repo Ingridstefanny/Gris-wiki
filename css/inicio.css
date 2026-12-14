@@ -270,3 +270,23 @@ main {
     font-size: 15px;
     margin: 0;
 }
+
+.artigos {
+    width: 80%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 25px 0 50px;
+    text-align: left;
+}
+
+/* Barra de pesquisa */
+
+.barra-pesquisa {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--texto);
+    padding: 12px;
+    border-radius: 18px;
+    margin-top: 35px;
+}
