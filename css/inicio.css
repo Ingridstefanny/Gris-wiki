@@ -348,3 +348,48 @@ main {
 .barra-pesquisa select:focus {
     outline: 2px solid var(--verde);
 }
+
+/* Título dos artigos em destaque */
+
+.titulo-destaques {
+    color: var(--texto);
+    font-size: 22px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+/* Container dos cards */
+
+.lista-artigos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Botão para visualizar todos os artigos */
+
+#ver-todos {
+    display: block;
+    margin: 35px auto 0;
+    padding: 12px 25px;
+    background-color: var(--vermelho);
+    color: var(--fundo);
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#ver-todos:hover {
+    opacity: 0.85;
+}
+
+/* Mensagem dos resultados da pesquisa */
+
+#mensagem-pesquisa {
+    text-align: center;
+    color: var(--texto);
+    margin-top: 20px;
+}
