@@ -7,23 +7,135 @@
     <link rel="stylesheet" href="css/inicio.css">
 </head>
 <body>
-    <header class="cabecalho">
+    <header class="cabecalho" id="inicio">
 
-        <div class="logo">
-            <h3>GRISPEDIA</h3>
-        </div>
+        <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="Logo da GRISPEDIA">
+            <span>GRISPEDIA</span>
+        </a>
 
-        <nav class="menu">
-            <a href="#inicio">Início</a>
-            <a href="#sobre">Sobre</a>
+        <nav class="menu" aria-label="Menu principal">
+            <a href="index.html" class="ativo">Início</a>
+            <a href="index.html#sobre">Sobre</a>
             <a href="#artigos">Artigos</a>
-            <a href="#galeria">Galeria</a>
+            <a href="galeria.html">Galeria</a>
         </nav>
-
         <button id="botaotema">Tema Escuro</button>
     </header>
 
-    <script src="js/inicio.js"></script>
+    <main>
+        <section class="hero">
+
+        <p class="hero-etiqueta">WIKI FEITA POR FÃS</p>
+
+        <h1 class="hero-titulo">GRIS</h1>
+
+        <p class="hero-subtitulo">Uma wiki sobre o jogo</p>
+
+        <div class="hero-imagem">
+            <img src="img/Inicio.avif" alt="Cenário em aquarela do jogo GRIS">
+        </div>
+
+        <a href="#sobre" class="hero-rolagem">
+            <span>Role para conhecer</span>
+            <span class="seta">↓</span>
+        </a>
+    </section>
+
+            <section class="sobre" id="sobre">
+
+                <p class="secao-etiqueta">SOBRE</p>
+                <h2 class="secao-titulo">Conheça o jogo</h2>
+
+                <div class="sobre-container">
+
+                    <article class="sobre-jogo">
+                        <h3>O jogo</h3>
+                        <p>GRIS é um jogo de plataforma e aventura que aborda temas como luto e superação. A história é contada de forma não verbal, com o mundo ganhando novas cores enquanto a protagonista avança em sua jornada.</p>
+                        <p>A GRISPEDIA foi criada para reunir informações e explorar o universo artístico do jogo.</p>
+                    </article>
+                    
+                    <article class="ficha-tecnica">
+                        <h3>Ficha técnica</h3>
+                        <dl>
+                            <dt>Estúdio</dt>
+                            <dd>Nomada Studio</dd>
+
+                            <dt>Publicadoras</dt>
+                            <dd>Devolver Digital</dd>
+
+                            <dt>Trilha sonora</dt>
+                            <dd>Berlinist</dd>
+
+                            <dt>Gênero</dt>
+                            <dd>Plataforma e aventura</dd>
+                        </dl>
+
+                    </article>
+                </div>
+            </section>
+
+<!-- Seção de artigos -->
+        <section class="artigos" id="artigos">
+
+            <p class="secao-etiqueta">ARTIGOS</p>
+            <h2 class="secao-titulo">O que você quer saber?</h2>
+
+            <form class="barra-pesquisa" id="form-pesquisa">
+
+                <input type="search" id="buscar-artigos" placeholder="Buscar artigos..." aria-label="Buscar artigos">
+
+                <select id="categorias" aria-label="Categorias">
+                    <option value="todas">Todas as categorias</option>
+                    <option value="capitulo">Capítulos</option>
+                    <option value="habilidade">Habilidades</option>
+                    <option value="simbolismo">Simbolismo</option>
+                    <option value="musica">Trilha sonora</option>
+                </select>
+
+                <button type="submit" id="botao-buscar">Buscar</button>
+
+            </form>
+
+            <h3 class="titulo-destaques" id="titulo-destaques">Artigos em destaque</h3>
+
+            <div class="lista-artigos" id="lista-artigos">
+            </div>
+
+            <button id="ver-todos" type="button">Ver todos os artigos</button>
+
+            <p id="mensagem-pesquisa" role="status"></p>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-conteudo">
+
+            <div class="rodape-sobre">
+                <h3>GRISPEDIA</h3>
+                    <p>
+                    Uma wiki feita por fãs para explorar o universo artístico e emocionante de GRIS.
+                    </p>
+            </div>
+
+        <nav class="rodape-links" aria-label="Links do rodapé">
+            <h3>Explore</h3>
+
+            <a href="index.html">Início</a>
+            <a href="index.html#sobre">Sobre</a>
+            <a href="index.html#artigos">Artigos</a>
+            <a href="galeria.html">Galeria</a>
+        </nav>
+
+        </div>
+
+        <p class="rodape-final">GRISPEDIA — Projeto acadêmico. Wiki não oficial de GRIS.</p>
+    </footer>
+
+    <script src="js/tema.js" defer></script>
+    <script type="module" src="js/inicio.js"></script>
 </body>
 
 
