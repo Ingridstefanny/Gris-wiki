@@ -39,6 +39,8 @@
         <a href="#sobre" class="hero-rolagem">
             <span>Role para conhecer</span>
             <span class="seta">↓</span>
+        </a>
+    </section>
 
             <section class="sobre" id="sobre">
 
@@ -73,10 +75,6 @@
                 </div>
             </section>
 
-        </a>
-
-        </section>
-
 <!-- Seção de artigos -->
         <section class="artigos" id="artigos">
 
@@ -88,33 +86,27 @@
                 <input type="search" id="buscar-artigos" placeholder="Buscar artigos..." aria-label="Buscar artigos">
 
                 <select id="categorias" aria-label="Categorias">
-
-                   <select id="categorias" aria-label="Categorias">
-
-                        <option value="todas">Todas as categorias</option>
-                        <option value="capitulo">Capítulos</option>
-                        <option value="habilidade">Habilidades</option>
-                        <option value="simbolismo">Simbolismo</option>
-                        <option value="musica">Trilha sonora</option>
-
-                    </select>
-
+                    <option value="todas">Todas as categorias</option>
+                    <option value="capitulo">Capítulos</option>
+                    <option value="habilidade">Habilidades</option>
+                    <option value="simbolismo">Simbolismo</option>
+                    <option value="musica">Trilha sonora</option>
                 </select>
 
                 <button type="submit" id="botao-buscar">Buscar</button>
 
             </form>
 
+            <h3 class="titulo-destaques" id="titulo-destaques">Artigos em destaque</h3>
+
+            <div class="lista-artigos" id="lista-artigos">
+            </div>
+
+            <button id="ver-todos" type="button">Ver todos os artigos</button>
+
+            <p id="mensagem-pesquisa" role="status"></p>
+
         </section>
-
-        <h3 class="titulo-destaques" id="titulo-destaques"> Artigos em destaque </h3>
-
-        <div class="lista-artigos" id="lista-artigos">
-
-        </div>
-
-        <button id="ver-todos" type="button"> Ver todos os artigos</button>
-        <p id="mensagem-pesquisa" role="status"></p>
 
     </main>
 
