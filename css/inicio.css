@@ -447,3 +447,22 @@ main {
     padding-top: 20px;
     border-top: 1px solid var(--borda);
 }
+
+/* Responsividade para tablets */
+
+@media (max-width: 900px) {
+
+    .lista-artigos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sobre,
+    .artigos {
+        width: 90%;
+    }
+
+    main {
+        background-size: 180px 450px, 180px 450px;
+    }
+
+}
