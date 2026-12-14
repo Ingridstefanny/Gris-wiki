@@ -4,26 +4,29 @@
     <meta charset="UTF-8" />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/galeria.css" />
-    <title>Galeria</title>
+    <title>Galeria - GRIS Wiki</title>
   </head>
   
   <body>
-    <header>
-      <img src="img/logo.png" alt="GRISPEDIA" />
-      <nav>
-        <div>Início</div>
-        <div>Sobre</div>
-        <div>Artigos</div>
-        <div>Galeria</div>
+    <header class="cabecalho" id="inicio">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Logo da GRISPEDIA">
+        <span>GRISPEDIA</span>
+      </a>
+      
+      <nav class="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="index.html#sobre">Sobre</a>
+        <a href="capitulos.html">Artigos</a>
+        <a href="galeria.html" class="ativo">Galeria</a>
       </nav>
-      <button>
-        <img src="img/icon/trocar-tema.png" />
-        Tema escuro
-      </button>
+      <button id="botaotema">Tema Escuro</button>
     </header>
     
-    <section id="galeria">
-    </section>
+    <main>
+      <section id="galeria">
+      </section>
+    </main>
     
     <script src="js/imagens.js"></script>
     <script src="js/galeria.js"></script>
