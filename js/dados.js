@@ -126,6 +126,68 @@ export const artigos = [
       "No fim do capítulo, cantar para as flores libera pássaros vermelhos que levam à cena final."
     ],
     "imagem": "img/habilidade-5.jpg"
+  },
+  {
+    "id": "simbolismo-1",
+    "categoria": "simbolismo",
+    "titulo": "Estágios do luto",
+    "resumo": "O jogo GRIS é uma metáfora para o processo de luto, representando cada capítulo com uma cor e um estágio do luto.",
+    "texto": [
+      "Capítulo 1: Cinza - Negação",
+      "Capítulo 2: Vermelho - Raiva",
+    ],
+    "imagem": "img/simbolismo-1.jpg"
+  },
+  {
+    "id": "simbolismo-2",
+    "categoria": "simbolismo",
+    "titulo": "Estrelas e lembranças",
+    "resumo": "As estrelas e lembranças são colecionáveis no jogo GRIS, representando progresso e memórias.",
+    "texto": [
+      "Estrelas: São necessárias para desbloquear novas áreas e habilidades. Cada capítulo possui um número específico de estrelas a serem coletadas.",
+      "Lembranças: São itens opcionais que representam memórias do passado. Coletá-las contribui para a compreensão da história e desbloqueia conquistas."
+    ],
+    "imagem": "img/simbolismo-2.jpg"
+  },
+  {
+    "id": "simbolismo-3",
+    "categoria": "simbolismo",
+    "titulo": "Habilidades e progresso",
+    "resumo": "As habilidades adquiridas ao longo do jogo GRIS permitem ao jogador superar desafios e avançar na história.",
+    "texto": [
+      "Pular e correr: Obtidas no Capítulo 1, permitem alcançar áreas mais altas e explorar o ambiente.",
+      "Pesada: Obtida no Capítulo 2, permite resistir a forças externas e interagir com o ambiente de forma mais eficaz.",
+      "Salto duplo: Obtido no Capítulo 3, permite atravessar grandes distâncias e acessar áreas inacessíveis.",
+      "Nadar: Obtido no Capítulo 4, permite explorar ambientes aquáticos e escapar de perigos.",
+      "Cantar: Obtido no Capítulo 5, permite interagir com criaturas e ativar mecanismos especiais."
+    ],
+    "imagem": "img/simbolismo-3.jpg"
+  },
+  {
+    "id": "simbolismo-4",
+    "categoria": "simbolismo",
+    "titulo": "Cores e emoções",
+    "resumo": "Cada capítulo do jogo GRIS é associado a uma cor que representa uma emoção específica, refletindo o estado emocional da protagonista.",
+    "texto": [
+      "Capítulo 1: Cinza - Representa a negação e a confusão inicial.",
+      "Capítulo 2: Vermelho - Representa a raiva e a frustração.",
+      "Capítulo 3: Verde - Representa a barganha e a esperança.",
+      "Capítulo 4: Azul - Representa a depressão e a introspecção.",
+      "Capítulo 5: Amarelo - Representa a aceitação e a resolução."
+    ],
+    "imagem": "img/simbolismo-4.jpg"
+  },
+  {
+    "id": "simbolismo-5",
+    "categoria": "simbolismo",
+    "titulo": "Símbolos e metáforas",
+    "resumo": "O jogo GRIS utiliza símbolos e metáforas visuais para transmitir emoções e narrativas sem diálogos.",
+    "texto": [
+      "As cores, formas e movimentos no jogo são cuidadosamente escolhidos para evocar sentimentos específicos.",
+      "Elementos como estrelas, lembranças e habilidades representam progresso emocional e crescimento pessoal.",
+      "A ausência de diálogos permite que os jogadores interpretem a história de maneira pessoal, conectando-se com a experiência da protagonista."
+    ],
+    "imagem": "img/simbolismo-5.jpg"
   }
 ];
 

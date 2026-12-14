@@ -20,4 +20,6 @@ if (!artigo) {
         p.textContent = paragrafo;
         corpo.append(p);
     });
+
+    document.querySelector("#resumo").textContent = artigo.resumo;
 }
