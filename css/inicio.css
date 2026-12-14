@@ -466,3 +466,158 @@ main {
     }
 
 }
+
+/* Responsividade para telas pequenas */
+
+@media (max-width: 768px) {
+
+    /* Cabeçalho */
+
+    .cabecalho {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px 5%;
+        gap: 15px;
+    }
+
+    .logo {
+        margin-right: auto;
+        font-size: 20px;
+    }
+
+    .logo img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    /* Hero */
+
+    .hero {
+        min-height: auto;
+        padding: 45px 5% 50px;
+    }
+
+    .hero-titulo {
+        font-size: clamp(65px, 15vw, 100px);
+    }
+
+    .hero-subtitulo {
+        font-size: 19px;
+        margin-bottom: 30px;
+    }
+
+    .hero-imagem {
+        width: 100%;
+        height: 250px;
+    }
+
+    .hero-rolagem {
+        margin-top: 35px;
+        padding-top: 0;
+    }
+
+    /* Seção Sobre */
+
+    .sobre-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .sobre-jogo,
+    .ficha-tecnica {
+        padding: 25px;
+    }
+
+    /* Pesquisa */
+
+    .barra-pesquisa {
+        flex-wrap: wrap;
+    }
+
+    .barra-pesquisa input {
+        flex: 1 1 100%;
+    }
+
+    .barra-pesquisa select {
+        flex: 1;
+    }
+
+    /* Rodapé */
+
+    .rodape-conteudo {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+}
+/* Responsividade para celulares */
+
+@media (max-width: 480px) {
+
+    .hero {
+        padding-top: 35px;
+    }
+
+    .hero-titulo {
+        font-size: 70px;
+    }
+
+    .hero-imagem {
+        height: 190px;
+        border-radius: 100px;
+    }
+
+    .secao-titulo {
+        font-size: 27px;
+    }
+
+    .sobre,
+    .artigos {
+        width: 92%;
+    }
+
+    /* Pesquisa em coluna */
+
+    .barra-pesquisa {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .barra-pesquisa input,
+    .barra-pesquisa select,
+    #botao-buscar {
+        width: 100%;
+        flex: auto;
+    }
+
+    /* Apenas um card por linha */
+
+    .lista-artigos {
+        grid-template-columns: 1fr;
+    }
+
+    /* Remover detalhes laterais que ocupam espaço */
+
+    main {
+        background-image: none;
+    }
+
+    /* Rodapé */
+
+    .rodape {
+        padding: 35px 6% 20px;
+    }
+
+}
