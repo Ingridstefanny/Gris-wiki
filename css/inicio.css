@@ -1,5 +1,18 @@
+:root {
+    --fundo: #f1f2d0;
+    --texto: #555345;
+    --marrom: #78683f;
+    --vermelho: #8b2a29;
+    --rosa: #efcdb7;
+    --verde: #9baa85;
+    --borda: #c8c8aa;
+}
+
 body{
-    background-color:#f1f2d0;
+    margin: 0;
+    background-color: var(--fundo);
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 * {
@@ -11,9 +24,12 @@ html {
 }   
 
 .logo{
-    text-align: left;
-    margin-right: auto;
-    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--texto);
+    font-size: 23px;
 }
 
 .logo img {
@@ -30,11 +46,22 @@ html {
 
 .menu a{
     text-decoration: none;
-    color: #78683f;
+    color: var(--texto);
+    font-size: 15px;
+    font-weight: bold;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
 }
 
 .menu a:hover{
-    color: #8b2a29;
+    color: var(--vermelho);
+
+}
+
+.menu a.ativo {
+    color: var(--vermelho);
+    border-bottom: 2px solid var(--vermelho);
 }
 
 .cabecalho{
@@ -44,4 +71,19 @@ html {
     padding: 15px 6%;
     border-bottom: 2px solid var(--borda);
     gap: 25px;
+}
+
+#botaotema {
+    background-color: var(--vermelho);
+    color: var(--fundo);
+    border: none;
+    border-radius: 25px;
+    padding: 9px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#botaotema:hover {
+    opacity: 0.85;
 }
