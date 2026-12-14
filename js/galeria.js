@@ -1,4 +1,6 @@
 const galeria = document.querySelector("#galeria");
+const areaslookup = ["Cinza", "Vermelho", "Verde", "Azul", "Amarelo", "Estrelas"];
+let area = -1;
 
 // _img_ e um objeto, nao uma imagem em si
 function criarImagem(img) {
@@ -8,7 +10,6 @@ function criarImagem(img) {
   imagem.setAttribute("src", img.path);
   imagem.setAttribute("alt", img.alt);
   imagem.classList.add("zoomable");
-  imagem.classList.add("galeria");
   const legenda = document.createElement("figcaption");
   legenda.textContent = img.caption;
   
@@ -16,10 +17,35 @@ function criarImagem(img) {
   return figura;
 }
 
-// copia tirada de componentes, importar a original quando os merges tiverem sido feitos
-function renderizar(lista, container, criarCard) {
-    container.replaceChildren();
-    lista.forEach((item) => container.append(criarCard(item)));
+function criarTitulo(id) {
+  area = id;
+  
+  const divisao = document.createElement("div");
+  divisao.classList.add("divisao-areas");
+  divisao.id = `area-${id}`;
+  
+  const alinhador = document.createElement("div");
+  alinhador.classList.add("alinhar");
+  const titulo = document.createElement("h1");
+  titulo.textContent = `Área ${id}: ${areaslookup[id-1]}`.toUpperCase();
+  titulo.classList.add("titulo");
+  const imagem = document.createElement("img");
+  imagem.setAttribute("src", `img/indicador-area-${id}.png`);
+  imagem.classList.add("area-icone");
+  
+  alinhador.append(titulo, imagem);
+  divisao.append(alinhador);
+  return divisao;
 }
 
-renderizar(imagens, galeria, criarImagem);
+function popularGaleria() {
+  imagens.forEach( (imagem) => {
+    if (imagem.area !== area) {
+      galeria.append(criarTitulo(imagem.area));
+    }
+    
+    galeria.append(criarImagem(imagem));
+  });
+}
+
+popularGaleria();
