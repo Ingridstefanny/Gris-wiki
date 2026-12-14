@@ -87,3 +87,24 @@ html {
 #botaotema:hover {
     opacity: 0.85;
 }
+
+.hero-rolagem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 65px;
+    color: var(--marrom);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-rolagem:hover {
+    color: var(--vermelho);
+}
+
+.seta {
+    font-size: 25px;
+}
