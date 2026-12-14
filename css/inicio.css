@@ -316,3 +316,35 @@ main {
     opacity: 0.7;
 }
 
+/* Seletor de categorias */
+
+.barra-pesquisa select {
+    flex: 1;
+    cursor: pointer;
+}
+
+/* Botão de busca */
+
+#botao-buscar {
+    background-color: var(--fundo);
+    color: var(--vermelho);
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#botao-buscar:hover {
+    background-color: var(--vermelho);
+    color: var(--fundo);
+}
+
+/* Destaque ao selecionar um campo */
+
+.barra-pesquisa input:focus,
+.barra-pesquisa select:focus {
+    outline: 2px solid var(--verde);
+}
