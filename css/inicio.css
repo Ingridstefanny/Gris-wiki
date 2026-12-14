@@ -2,15 +2,30 @@ body{
     background-color:#f1f2d0;
 }
 
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}   
+
 .logo{
     text-align: left;
     margin-right: auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
 }
 
 .menu{
-    display:flex;
-    gap: 25px;
-
+    display: flex;
+    align-items: center;
+    gap: 35px;
 }
 
 .menu a{
@@ -23,8 +38,10 @@ body{
 }
 
 .cabecalho{
-    display:flex;
+    display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 20px 40px;
+    padding: 15px 6%;
+    border-bottom: 2px solid var(--borda);
+    gap: 25px;
 }
