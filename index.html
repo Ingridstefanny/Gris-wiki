@@ -75,7 +75,7 @@
 
         </a>
 
-    </section>
+        </section>
 
 <!-- Seção de artigos -->
         <section class="artigos" id="artigos">
@@ -89,13 +89,15 @@
 
                 <select id="categorias" aria-label="Categorias">
 
-                    <option value="todas">Todas as categorias</option>
-                    <option value="capitulos">Capítulos</option>
-                    <option value="habilidades">Habilidades</option>
-                    <option value="personagens">Personagens</option>
-                    <option value="regioes">Regiões</option>
-                    <option value="arte">Arte e simbolismo</option>
-                    <option value="trilha-sonora">Trilha sonora</option>
+                   <select id="categorias" aria-label="Categorias">
+
+                        <option value="todas">Todas as categorias</option>
+                        <option value="capitulo">Capítulos</option>
+                        <option value="habilidade">Habilidades</option>
+                        <option value="simbolismo">Simbolismo</option>
+                        <option value="musica">Trilha sonora</option>
+
+                    </select>
 
                 </select>
 
@@ -105,6 +107,15 @@
 
         </section>
 
+        <h3 class="titulo-destaques" id="titulo-destaques"> Artigos em destaque </h3>
+
+        <div class="lista-artigos" id="lista-artigos">
+
+        </div>
+
+        <button id="ver-todos" type="button"> Ver todos os artigos</button>
+        <p id="mensagem-pesquisa" role="status"></p>
+        
     </main>
 
     <footer>
