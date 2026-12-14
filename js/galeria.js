@@ -27,7 +27,7 @@ function criarTitulo(id) {
   const alinhador = document.createElement("div");
   alinhador.classList.add("alinhar");
   const titulo = document.createElement("h1");
-  titulo.textContent = `Área ${id}: ${areaslookup[id-1]}`.toUpperCase();
+  titulo.textContent = `Área ${id}: ${areaslookup[id-1]}`;
   titulo.classList.add("titulo");
   const imagem = document.createElement("img");
   imagem.setAttribute("src", `img/indicador-area-${id}.png`);
