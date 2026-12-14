@@ -94,6 +94,10 @@ main {
     padding: 24px;
 }
 
+img {
+    width: 600px;
+}
+
 .video,
 #video {
     display: flex;
