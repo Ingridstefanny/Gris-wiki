@@ -11,7 +11,7 @@ export const artigos = [
       "Continue subindo e ela logo coletará outra estrela. Uma cena é acionada na parte superior, mostrando uma ponte estelar. Indicadores visuais e sonoros mostram que você tem duas das três estrelas necessárias. O conceito de ponte estelar se repete ao longo do jogo.",
       "Vá para a esquerda, pule nas escadas e comece a subir na torre. Uma ponte estelar se formará quando você chegar ao topo, pois esta requer apenas duas estrelas para ser concluída, levando você à torre que contém a estrela restante necessária para progredir ainda mais. Depois de coletar a estrela, desça novamente e volte para a primeira ponte estelar, que agora você pode completar e cruzar. Continue até acionar uma cena na palma da mão de uma estátua quebrada."
     ],
-    "imagem": "img/capitulo-1.jpg"
+    "imagem": "img/artigo/capitulo-1.png"   
   },
   {
     "id": "capitulo-2",
@@ -25,7 +25,7 @@ export const artigos = [
       "Estrela do balão: encontre o balão com uma estrela e uma lembrança. Quebre a rocha abaixo dele, suba pela torre e use Pesada na plataforma presa ao balão para recolhê-lo.",
       "Final do capítulo: combine as estrelas para criar pontes de constelação e ative o moinho de vento final. Alcance as mãos de pedra, complete o desafio Verde e retorne ao templo. A árvore ganhará sua cor verde, as estrelas formarão a constelação e o próximo reino será revelado."
     ],
-    "imagem": "img/capitulo-2.jpg"
+    "imagem": "img/artigo/capitulo-2.png"
   },
   {
     "id": "capitulo-3",
@@ -40,7 +40,7 @@ export const artigos = [
       "Desafio final e templo: avance pelas estátuas e pássaros gigantes, subindo até o sino colossal. Use Pesada perto do pássaro para resistir a seus gritos e fazê-lo tocar os sinos. Depois, siga pela ponte de estrelas até a estátua da mão estendida e complete o desafio Azul – Uma cor foi trazida de volta.",
       "Retorno ao templo: use pássaros vermelhos e cachoeiras flutuantes para atravessar a piscina e o lago. Ao alcançar o templo, fique abaixo da árvore central para reunir suas estrelas à constelação e concluir o capítulo."
     ],
-    "imagem": "img/capitulo-3.jpg"
+    "imagem": "img/artigo/capitulo-3.png"
   },
   {
     "id": "capitulo-4",
@@ -55,7 +55,7 @@ export const artigos = [
       "Desafios e abismo: ache o túnel secreto abaixo da concha para concluir Depressão – Quarta Etapa; reúna as seis estrelas na concha para despertar a tartaruga vermelha, siga sua luz pelo abismo e suba a cachoeira até a mão da estátua (Amarelo – Uma Cor Foi Trazida de Volta).",
       "Fuga da enguia e templo: escape da enguia sincronizando o nado rápido, passe pelas águas-vivas, seja resgatado pela tartaruga na segunda perseguição, ilumine as árvores de luz e frondes azuis (com Pesada), suba as cachoeiras e libere as seis estrelas no templo."
     ],
-    "imagem": "img/capitulo-4.jpg"
+    "imagem": "img/artigo/capitulo-4.png"
   },
   {
     "id": "capitulo-5",
@@ -70,7 +70,7 @@ export const artigos = [
       "Estrela e lembrança finais: colete a estrela no fim do caminho, cante para Fowl #7 (Fadas Encantadas – Cante para os Pássaros Encantados), quebre o piso e nade pelo corredor subaquático para confirmar a última lembrança.",
       "Encerramento: volte à área central da habilidade de cantar, cante para as flores nos dois lados da pedra para liberar pássaros vermelhos e suba a torre esquerda até o topo para a cena final na escuridão, concluindo o capítulo e o estágio da aceitação."
     ],
-    "imagem": "img/capitulo-5.jpg"
+    "imagem": "img/artigo/capitulo-5.png"
   },
   {
     "id": "habilidade-1",
@@ -130,65 +130,116 @@ export const artigos = [
   {
     "id": "simbolismo-1",
     "categoria": "simbolismo",
-    "titulo": "Estágios do luto",
-    "resumo": "O jogo GRIS é uma metáfora para o processo de luto, representando cada capítulo com uma cor e um estágio do luto.",
-    "texto": [
-      "Capítulo 1: Cinza - Negação",
-      "Capítulo 2: Vermelho - Raiva",
+    "titulo": "Cinza (Início/Negação)",
+    "resumo": [
+      "Apatia, choque, vazio, ausência de sentido após a perda.",
+      "Cenário desértico e estático; Gris mal consegue correr ou pular no começo."
     ],
     "imagem": "img/simbolismo-1.jpg"
   },
   {
     "id": "simbolismo-2",
     "categoria": "simbolismo",
-    "titulo": "Estrelas e lembranças",
-    "resumo": "As estrelas e lembranças são colecionáveis no jogo GRIS, representando progresso e memórias.",
-    "texto": [
-      "Estrelas: São necessárias para desbloquear novas áreas e habilidades. Cada capítulo possui um número específico de estrelas a serem coletadas.",
-      "Lembranças: São itens opcionais que representam memórias do passado. Coletá-las contribui para a compreensão da história e desbloqueia conquistas."
+    "titulo": "Vermelho (Raiva)",
+    "resumo": [
+      "Frustração, revolta, tempestade interna e necessidade de firmeza.",
+      "Ventos violentos que empurram a personagem e exigem peso e resistência para avançar."
     ],
     "imagem": "img/simbolismo-2.jpg"
   },
   {
     "id": "simbolismo-3",
     "categoria": "simbolismo",
-    "titulo": "Habilidades e progresso",
-    "resumo": "As habilidades adquiridas ao longo do jogo GRIS permitem ao jogador superar desafios e avançar na história.",
-    "texto": [
-      "Pular e correr: Obtidas no Capítulo 1, permitem alcançar áreas mais altas e explorar o ambiente.",
-      "Pesada: Obtida no Capítulo 2, permite resistir a forças externas e interagir com o ambiente de forma mais eficaz.",
-      "Salto duplo: Obtido no Capítulo 3, permite atravessar grandes distâncias e acessar áreas inacessíveis.",
-      "Nadar: Obtido no Capítulo 4, permite explorar ambientes aquáticos e escapar de perigos.",
-      "Cantar: Obtido no Capítulo 5, permite interagir com criaturas e ativar mecanismos especiais."
+    "titulo": "Verde (Barganha)",
+    "resumo": [
+      "Tentativa de negociar com a dor, apego a vínculos e busca por controle ou reparo.",
+      "Florestas, ruínas vivas e momentos de tentativa de reconstruir o que se quebrou."
     ],
     "imagem": "img/simbolismo-3.jpg"
   },
   {
     "id": "simbolismo-4",
     "categoria": "simbolismo",
-    "titulo": "Cores e emoções",
-    "resumo": "Cada capítulo do jogo GRIS é associado a uma cor que representa uma emoção específica, refletindo o estado emocional da protagonista.",
-    "texto": [
-      "Capítulo 1: Cinza - Representa a negação e a confusão inicial.",
-      "Capítulo 2: Vermelho - Representa a raiva e a frustração.",
-      "Capítulo 3: Verde - Representa a barganha e a esperança.",
-      "Capítulo 4: Azul - Representa a depressão e a introspecção.",
-      "Capítulo 5: Amarelo - Representa a aceitação e a resolução."
+    "titulo": "Azul (Depressão)",
+    "resumo": [
+      "Melancolia profunda, peso emocional, isolamento e mergulho no inconsciente.",
+      "Cavernas submersas, águas escuras e ambientes opressores onde nadar simboliza lidar com o peso."
     ],
     "imagem": "img/simbolismo-4.jpg"
   },
   {
     "id": "simbolismo-5",
     "categoria": "simbolismo",
-    "titulo": "Símbolos e metáforas",
-    "resumo": "O jogo GRIS utiliza símbolos e metáforas visuais para transmitir emoções e narrativas sem diálogos.",
-    "texto": [
-      "As cores, formas e movimentos no jogo são cuidadosamente escolhidos para evocar sentimentos específicos.",
-      "Elementos como estrelas, lembranças e habilidades representam progresso emocional e crescimento pessoal.",
-      "A ausência de diálogos permite que os jogadores interpretem a história de maneira pessoal, conectando-se com a experiência da protagonista."
+    "titulo": "Amarelo / Luz (Aceitação)",
+    "resumo": [
+      "Clareza, calor, esperança e integração da perda sem apagar a história.",
+      "Luz que revela caminhos ocultos, florescimento e reconciliação com o passado."
     ],
     "imagem": "img/simbolismo-5.jpg"
+  },
+  {
+    "id": "musica-1",
+    "categoria": "musica",
+    "titulo": "Mae",
+    "video": "https://www.youtube.com/embed/VdFMNT1tXEQ?si=2ZXAWQ2l4d0rnXM0"
+  },
+  {
+    "id": "musica-2",
+    "categoria": "musica",
+    "titulo": "Gris, Pt. 1",
+    "video": "https://www.youtube.com/embed/Z4XQ7BDMtZo?si=SxCHuiCRUOM-CB7-"
+  },
+  {
+    "id": "musica-3",
+    "categoria": "musica",
+    "titulo": "Debris",
+    "video": "https://www.youtube.com/embed/s_oFH6JxeKs?si=N9Me-My8ALVH3I47"
+  },
+  {
+    "id": "musica-4",
+    "categoria": "musica",
+    "titulo": "Meridian",
+    "video": "https://www.youtube.com/embed/YzFO8uR0o2s?si=ei2yvMADjEfmD7C_"
+  },
+  {
+    "id": "musica-5",
+    "categoria": "musica",
+    "titulo": "Chiasm",
+    "video": "https://www.youtube.com/embed/ijR6qGcubTU?si=awHBVKJRzzidiLmV"
+  },
+  {
+    "id": "musica-6",
+    "categoria": "musica",
+    "titulo": "Perseverance",
+    "video": "https://www.youtube.com/embed/GPMDZy-x-xs?si=d6A1T2AqQt24fJZI"
+  },
+  {
+    "id": "musica-7",
+    "categoria": "musica",
+    "titulo": "Boundary",
+    "video": "https://www.youtube.com/embed/fsWqnBLdFK4?si=D407kWsLPHmJtAS5"
+  },
+  {
+    "id": "musica-8",
+    "categoria": "musica",
+    "titulo": "Windmill",
+    "video": "https://www.youtube.com/embed/JOd5iVtea3c?si=V2zZNnhJPZfJpwO7"
+  },
+  {
+    "id": "musica-9",
+    "categoria": "musica",
+    "titulo": "Opaque",
+    "video": "https://www.youtube.com/embed/djvi2LVQOqc?si=F_zJnEdyuzVmN40B"
+  },
+  {
+    "id": "musica-10",
+    "categoria": "musica",
+    "titulo": "Tobu",
+    "video": "https://www.youtube.com/embed/LX7JAHLxLdU?si=rOgyDdF7ZDvNovOT"
   }
+
 ];
+
+
 
 export default artigos;
