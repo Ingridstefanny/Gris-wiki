@@ -118,3 +118,51 @@ function criarCardInicio(artigo) {
 // Renderizando os artigos em destaque
 
 renderizar(destaques, listaArtigos, criarCardInicio);
+
+// Normalização dos textos para pesquisa
+function normalizarTexto(texto) {
+    return texto
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .trim();
+}
+
+// Pesquisa de artigos
+function pesquisarArtigos(evento) {
+    evento.preventDefault();
+
+    const busca = normalizarTexto(campoBusca.value);
+    const categoriaSelecionada = categorias.value;
+
+    const resultados = artigos.filter(artigo => {
+
+        const textoArtigo = normalizarTexto(
+            artigo.titulo + " " +
+            obterResumo(artigo) + " " +
+            nomesCategorias[artigo.categoria]
+        );
+
+        const correspondeBusca = textoArtigo.includes(busca);
+
+        const correspondeCategoria =
+            categoriaSelecionada === "todas" ||
+            artigo.categoria === categoriaSelecionada;
+
+        return correspondeBusca && correspondeCategoria;
+    });
+
+    renderizar(resultados, listaArtigos, criarCardInicio);
+
+    tituloDestaques.textContent = "Resultados da pesquisa";
+    botaoVerTodos.textContent = "Ver todos os artigos";
+
+    if (resultados.length === 0) {
+        mensagemPesquisa.textContent = "Nenhum artigo encontrado.";
+    } else {
+        mensagemPesquisa.textContent =
+            `${resultados.length} artigo(s) encontrado(s).`;
+    }
+}
+
+formulario.addEventListener("submit", pesquisarArtigos);
