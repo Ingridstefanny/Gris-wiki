@@ -84,12 +84,8 @@ html {
     transition: 0.3s;
 }
 
-.menu a:hover{
-    color: var(--vermelho);
-
-}
-
-.menu a.ativo {
+.menu a:hover,
+.menu a:focus-visible {
     color: var(--vermelho);
     border-bottom: 2px solid var(--vermelho);
 }
