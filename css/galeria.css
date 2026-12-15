@@ -7,6 +7,23 @@
   --verde: #9baa85;
   --borda: #c8c8aa;
 }
+/* Cores do tema escuro */
+
+body.tema-escuro {
+    --fundo: #1f2528;
+    --texto: #e8e5d9;
+    --marrom: #d3b99b;
+    --vermelho: #eea59a;
+    --rosa: #49393e;
+    --verde: #344842;
+    --borda: #596160;
+}
+
+body.tema-escuro main {
+    background-image:
+        url("../img/linha branca da esquerda.png"),
+        url("../img/linha branca da direita.png");
+}
 
 body {
   margin: 0;
@@ -154,3 +171,92 @@ figcaption {
   margin: 0.5% 0px 1%;
 }
 
+/* Responsividade para tablets */
+
+@media (max-width: 900px) {
+
+    #galeria {
+        width: 85%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    main {
+        background-size: 180px 450px, 180px 450px;
+    }
+
+    .titulo {
+        font-size: 30px;
+    }
+
+    .area-icone {
+        height: 45px;
+    }
+}
+
+/* Responsividade do cabeçalho */
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px 5%;
+        gap: 15px;
+        min-width: 0;
+    }
+
+    .logo {
+        margin-right: auto;
+        font-size: 20px;
+    }
+
+    .logo img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    main {
+        min-width: 0;
+    }
+}
+
+/* Responsividade para celulares */
+
+@media (max-width: 480px) {
+
+    #galeria {
+        width: 92%;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .titulo {
+        font-size: 24px;
+        white-space: normal;
+    }
+
+    .area-icone {
+        height: 35px;
+    }
+
+    figure {
+        width: 100%;
+    }
+
+    main,
+    body.tema-escuro main {
+        background-image: none;
+    }
+}
