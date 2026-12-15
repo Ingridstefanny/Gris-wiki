@@ -166,3 +166,30 @@ function pesquisarArtigos(evento) {
 }
 
 formulario.addEventListener("submit", pesquisarArtigos);
+
+// Alternar entre todos os artigos e os destaques
+
+botaoVerTodos.addEventListener("click", function () {
+
+    campoBusca.value = "";
+    categorias.value = "todas";
+    mensagemPesquisa.textContent = "";
+
+    if (botaoVerTodos.textContent.trim() === "Voltar aos destaques") {
+
+        renderizar(destaques, listaArtigos, criarCardInicio);
+
+        tituloDestaques.textContent = "Artigos em destaque";
+        botaoVerTodos.textContent = "Ver todos os artigos";
+
+    } else {
+
+        renderizar(artigos, listaArtigos, criarCardInicio);
+
+        tituloDestaques.textContent = "Todos os artigos";
+        botaoVerTodos.textContent = "Voltar aos destaques";
+
+        mensagemPesquisa.textContent =
+            `${artigos.length} artigos disponíveis.`;
+    }
+});
