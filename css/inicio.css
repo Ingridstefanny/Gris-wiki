@@ -29,7 +29,6 @@ body.tema-escuro main {
     background-repeat: repeat-y, repeat-y;
     background-size: 350px 650px, 350px 650px;
 }
-
 body.tema-escuro .rodape {
     background-color: #171d20;
     color: var(--texto);
@@ -651,4 +650,7 @@ main {
         padding: 35px 6% 20px;
     }
 
+    body.tema-escuro main {
+        background-image: none;
+    }
 }
