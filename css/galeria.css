@@ -7,6 +7,23 @@
   --verde: #9baa85;
   --borda: #c8c8aa;
 }
+/* Cores do tema escuro */
+
+body.tema-escuro {
+    --fundo: #1f2528;
+    --texto: #e8e5d9;
+    --marrom: #d3b99b;
+    --vermelho: #eea59a;
+    --rosa: #49393e;
+    --verde: #344842;
+    --borda: #596160;
+}
+
+body.tema-escuro main {
+    background-image:
+        url("../img/linha branca da esquerda.png"),
+        url("../img/linha branca da direita.png");
+}
 
 body {
   margin: 0;
